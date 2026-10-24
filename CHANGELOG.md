@@ -2,6 +2,40 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-10-24)
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`9d2e90e`](https://github.com/stdlib-js/stdlib/commit/9d2e90eb81237e374dbe3b2ce247130ac67d3651) - **test:** migrate `constants/float64/pi-squared` to ULP-based assertions [(#16253)](https://github.com/stdlib-js/stdlib/pull/16253) _(by Athan Reines)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Athan Reines
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.2.3">
 
 ## 0.2.3 (2026-02-05)
